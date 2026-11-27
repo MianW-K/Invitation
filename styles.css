@@ -1541,3 +1541,39 @@ body.invitation-open::after {
   #stage.card-revealed .intro-card { animation: none; opacity: 1; transform: none; }
   .intro-card-screen { transition-duration: .01ms; }
 }
+
+/* Keep the mobile invitation centered and remove the reserved scrollbar gutter. */
+html,
+body {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+body.invitation-open {
+  width: 100%;
+  min-width: 0;
+  overflow-x: clip !important;
+}
+
+body.invitation-open main {
+  width: 100%;
+  max-width: 650px;
+  margin-inline: auto;
+}
+
+body.invitation-open main::before {
+  left: 8px;
+  right: 8px;
+}
+
+body.invitation-open::after {
+  left: max(8px, env(safe-area-inset-left, 0px));
+  right: max(8px, env(safe-area-inset-right, 0px));
+}
