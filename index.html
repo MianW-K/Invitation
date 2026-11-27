@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ur-Latn">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Kahkashan &amp; washakh – Engagement</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="animations.css">
+</head>
+
+<body class="locked">
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <div id="stage" class="opening-stage">
+    <div class="intro-frame" id="intro-frame">
+      <img class="envelope-poster" src="envelope-poster.png" alt="Siyah aur sunehri muhr-band khat" aria-hidden="true">
+      <video class="envelope-film" id="intro-video" poster="envelope-poster.png" muted playsinline preload="metadata" aria-label="Gold seal se khulta hua engagement invitation">
+        <source src="envelope-opening-frames.mp4" type="video/mp4">
+      </video>
+      <button class="seal-trigger" id="open-seal" type="button" aria-label="Gold seal par click karke khat kholein">
+        <span class="sr-only">Gold seal kholein</span>
+      </button>
+      <div class="intro-card-screen" id="intro-card-screen" aria-hidden="true">
+        <article class="intro-card">
+          <small>THE ENGAGEMENT OF</small>
+          <h1>Kahkashan <span>&amp;</span> Washakh</h1>
+          <div class="card-ornament" aria-hidden="true"><span>✦</span></div>
+          <p class="card-invitation-copy">Aap ko hamari khushi ke is khaas mauqe par shirkat ki dawat hai</p>
+          <p class="card-date">Monday, 14 December 2026</p>
+          <p class="card-venue">7:00 PM<br>Lahore Castle Banquet Hall</p>
+          <button id="enter-invitation" type="button">Invitation dekhein</button>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <div class="garland g1"></div>
+  <div class="garland g2"></div>
+  <div class="lights" id="lights"></div>
+  <main>
+    <p class="top">Bismillah ir-Rahman ir-Rahim</p>
+    <div class="names">
+      <button class="nm" data-c="Hader aur .......... ki beti">
+        Kahkashan
+      </button>
+      <span class="and">And</span>
+      <button class="nm" data-c="Amir aur Mona ka beta">Washakh</button>
+    </div>
+    <p id="cap" aria-live="polite">Naam par tap karein</p>
+    <div class="stage3d">
+      <div id="r3d" role="img" aria-label="Ghoomti hui 3D angoothi"></div>
+    </div>
+    <p class="drag">Angoothi ko ghumane ke liye drag karein</p>
+    <div class="when">
+      <b>14 December 2026</b><span>Monday, 7:00 PM</span>
+    </div>
+    <div id="count" aria-label="Engagement mein baqi waqt">
+      <div><strong>0</strong><small>Din</small></div>
+      <div><strong>0</strong><small>Ghantay</small></div>
+      <div><strong>0</strong><small>Minute</small></div>
+      <div><strong>0</strong><small>Second</small></div>
+    </div>
+
+    <section>
+      <h2>Us raat ka silsila</h2>
+      <p class="sub">Har diya click ker k roshan karein aur dekhein kya kya hoga</p>
+      <ul class="evs" id="evs">
+        <li class="ev">
+          <button class="diya" aria-pressed="false" aria-label="Diya roshan karein: Mehman aamad">
+            <span class="flame"></span><svg width="56" height="26" viewBox="0 0 56 26">
+              <path d="M2 6Q28 40 54 6Q28 12 2 6Z" fill="#c4683a" />
+              <path d="M2 6Q28 12 54 6" stroke="#f0a15c" stroke-width="2" fill="none" />
+            </svg>
+          </button>
+          <div class="t"><b>7:00 PM</b>Mehman aamad</div>
+        </li>
+        <li class="ev">
+          <button class="diya" aria-pressed="false" aria-label="Diya roshan karein: Rasm-e-angoothi">
+            <span class="flame"></span><svg width="56" height="26" viewBox="0 0 56 26">
+              <path d="M2 6Q28 40 54 6Q28 12 2 6Z" fill="#c4683a" />
+              <path d="M2 6Q28 12 54 6" stroke="#f0a15c" stroke-width="2" fill="none" />
+            </svg>
+          </button>
+          <div class="t"><b>8:15 PM</b>Rasm-e-angoothi</div>
+        </li>
+        <li class="ev">
+          <button class="diya" aria-pressed="false" aria-label="Diya roshan karein: Cake aur photos">
+            <span class="flame"></span><svg width="56" height="26" viewBox="0 0 56 26">
+              <path d="M2 6Q28 40 54 6Q28 12 2 6Z" fill="#c4683a" />
+              <path d="M2 6Q28 12 54 6" stroke="#f0a15c" stroke-width="2" fill="none" />
+            </svg>
+          </button>
+          <div class="t"><b>8:45 PM</b>khandaani photos</div>
+        </li>
+        <li class="ev">
+          <button class="diya" aria-pressed="false" aria-label="Diya roshan karein: Dinner">
+            <span class="flame"></span><svg width="56" height="26" viewBox="0 0 56 26">
+              <path d="M2 6Q28 40 54 6Q28 12 2 6Z" fill="#c4683a" />
+              <path d="M2 6Q28 12 54 6" stroke="#f0a15c" stroke-width="2" fill="none" />
+            </svg>
+          </button>
+          <div class="t"><b>9:30 PM</b>Dinner</div>
+        </li>
+      </ul>
+      <p id="dcount">0 / 4 diye roshan</p>
+    </section>
+
+    <section>
+      <h2>Tafseelat</h2>
+      <div class="card">
+        <div class="row">
+          <span>Venue</span><span>Lahore Castle Banquet Hall</span>
+        </div>
+        <div class="row">
+          <span>Dress code</span><span>Pastel ya traditional</span>
+        </div>
+        <div class="row">
+          <span>Mezbaan</span><span>Mian and ...... khandaan</span>
+        </div>
+      </div>
+      <div class="btns">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Lahore+Castle+Banquet+Hall"
+          target="_blank" rel="noopener">Location dekhein</a>
+        <a class="btn"
+          href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Kahkashan+%26+Washakh+Engagement&amp;dates=20261214T140000Z/20261214T170000Z&amp;location=Lahore+Castle+Banquet+Hall"
+          target="_blank" rel="noopener">Calendar mein shamil karein</a>
+      </div>
+    </section>
+    <footer>Kahkashan &amp; Washakh<small>Dua mein yaad rakhein</small></footer>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <div id="floating-petals" aria-hidden="true"></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+  <script src="scroll3d.js"></script>
+</body>
+
+</html>
